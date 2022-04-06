@@ -22,6 +22,8 @@ List of tasks is saved on exit, reloaded on startup.
 ## Screenshots
 
 ![](https://github.com/LeFlutiau/PomodoroTimer/blob/master/PomodoroTimer/screenshots/pomodoro-timer.png)
+![](https://github.com/LeFlutiau/PomodoroTimer/blob/master/PomodoroTimer/screenshots/pomodoro-options.png)
+![](https://github.com/LeFlutiau/PomodoroTimer/blob/master/PomodoroTimer/screenshots/pomodoro-tasklist.png)
 
 ## TODO
 
