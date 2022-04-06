@@ -1,0 +1,24 @@
+# Welcome to the PomodoroTimer wiki!
+
+## Why this application ?
+
+I used to work with Pomodairo, but since AdobeAir is no longer supported it's gone.
+So this small project to create a replacement.
+It's my first attempt at a C# application, so don't expect rocket science and incredible programming skills.
+The only goal it to make it work the way I need.
+
+## Features
+
+This app implements the basic features required to support the "PomodoroTechnique (C)":
+* tasks split in a maximum number of "pomodoros" of a given duration
+* short pause between each pomodoro
+* long pause after a number of pomodoro
+
+Pomodoro and pause durations can be set by the user - saved on exit.
+List of tasks is saved on exit, reloaded on startup.
+
+## TODO
+
+* Select the current task
+
+## Bugs and known limitations
