@@ -2,7 +2,9 @@
 
 ## Why this application ?
 
-I used to work with Pomodairo, but since AdobeAir is no longer supported it's gone.
+I used to work with Pomodairo (https://github.com/leonardoamx/pomodairo) - great great app.
+But since AdobeAir is no longer supported it's impossible to use it any longer.
+
 So this small project to create a replacement.
 It's my first attempt at a C# application, so don't expect rocket science and incredible programming skills.
 The only goal it to make it work the way I need.
