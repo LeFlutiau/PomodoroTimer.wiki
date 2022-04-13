@@ -15,6 +15,7 @@ This app implements the basic features required to support the "PomodoroTechniqu
 * tasks split in a maximum number of "pomodoros" of a given duration
 * short pause between each pomodoro
 * long pause after a number of pomodoro
+* task list for a minimum daily planification
 
 Pomodoro and pause durations can be set by the user - saved on exit.
 List of tasks is saved on exit, reloaded on startup.
