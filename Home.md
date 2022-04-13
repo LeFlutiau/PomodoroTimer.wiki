@@ -27,6 +27,10 @@ List of tasks is saved on exit, reloaded on startup.
 
 ## TODO
 
-* Select the current task
+* Option to mark a task as "done" in the timer window
+* Option to move to the next task in the timer window
+* Store completed tasks in history (file or DB) for statistics
+* Add a sound at timer start
+* Add option to disable sounds
 
 ## Bugs and known limitations
